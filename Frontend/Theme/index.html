@@ -1,0 +1,991 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Frugness — Botanical &amp; Mineral Perfumery</title>
+  <link href="https://fonts.googleapis.com/css2?family=Host+Grotesk:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <div class="page">
+
+    <!-- 1. ANNOUNCE BAR -->
+    <div class="announce-bar">
+      <div class="container">
+        <span>Complimentary 2 ml discovery vial with every Eau de Parfum</span>
+        <a href="#featured">Free shipping over $120</a>
+      </div>
+    </div>
+
+    <main>
+
+      <!-- 2. HERO -->
+      <section class="hero">
+        <img class="hero-bg" src="https://lh3.googleusercontent.com/aida/ALJJyrBGCUbHQYrNjx8sZ107zbryDIWAn_DCz3JdfoXthsskGzq0EL6nG83cK7HO45GxwiDeS_Wm2_t4OpQM6Tfj9lvujtAPVl8kBNBZIQPbmNBGncFqaHmFeRpbTdjeDYKH0_V9sitTbDH0HVhiiXTsAejXXDR_mwdHA6XFA9FNu4msXmHPv2aoSQCY7_3qmjCdEZ12IzHwusNQ2yu6Fq5aLtIe79MXfzOm754kqPtuWyTjL3xDUij-5nMFJ9YgwyEVD-8" alt="Sculptural Frugness Eau de Parfum bottle on travertine stone in golden sunlight">
+        <div class="hero-overlay" aria-hidden="true"></div>
+        <div class="hero-overlay-top" aria-hidden="true"></div>
+
+        <!-- HEADER / NAVIGATION -->
+        <header id="site-header" class="site-header">
+          <div class="header-inner">
+            <a href="#" class="brand">Frugness</a>
+
+            <nav aria-label="Primary" class="primary-nav">
+              <button id="nav-fragrances-trigger" type="button" aria-expanded="true" aria-controls="mega-menu" data-mega-trigger="fragrances">
+                <span>Fragrances</span>
+                <span class="material-symbols-outlined nav-icon" aria-hidden="true">keyboard_arrow_down</span>
+              </button>
+              <button id="nav-collections-trigger" type="button" aria-expanded="false" aria-controls="mega-menu" data-mega-trigger="collections">
+                <span>Collections</span>
+                <span class="material-symbols-outlined nav-icon" aria-hidden="true">keyboard_arrow_down</span>
+              </button>
+              <a href="#featured">Bestsellers</a>
+              <a href="#lookbook">Lookbook</a>
+              <a href="#newsletter">Journal</a>
+            </nav>
+
+            <div class="header-actions">
+              <button id="search-trigger" type="button" aria-label="Search fragrances" class="icon-btn">
+                <span class="material-symbols-outlined nav-icon" aria-hidden="true">search</span>
+              </button>
+              <button type="button" aria-label="Account" class="icon-btn">
+                <span class="material-symbols-outlined nav-icon" aria-hidden="true">person</span>
+              </button>
+              <button id="bag-button" type="button" class="bag-btn">
+                <span class="material-symbols-outlined nav-icon" aria-hidden="true">local_mall</span>
+                <span>Bag (<span id="bag-count" class="bag-count">2</span>)</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- MEGA MENU PANEL -->
+          <div id="mega-menu" role="region" aria-label="Fragrances and collections menu" class="mega-menu">
+            <div class="container">
+              <div class="mega-grid">
+                <div class="mega-col">
+                  <span class="mega-heading">Olfactory Families</span>
+                  <ul class="mega-list">
+                    <li><a href="#categories">Floral &amp; Gourmand</a></li>
+                    <li><a href="#categories">Woody &amp; Mineral</a></li>
+                    <li><a href="#categories">Citrus &amp; Botanical</a></li>
+                    <li><a href="#categories">Resin &amp; Amber</a></li>
+                    <li><a href="#featured" class="mega-all">View all 24 fragrances</a></li>
+                  </ul>
+                </div>
+
+                <div class="mega-col">
+                  <span class="mega-heading">Collections</span>
+                  <ul class="mega-list">
+                    <li><a href="#featured">Eau de Parfum (50 ml &amp; 100 ml)</a></li>
+                    <li><a href="#collections">The Layering Trio</a></li>
+                    <li><a href="#limited-drop">Limited Extraits</a></li>
+                    <li><a href="#collections">Discovery Vial Sets</a></li>
+                    <li><a href="#featured">Refillable Flacons</a></li>
+                  </ul>
+                </div>
+
+                <div class="mega-col">
+                  <span class="mega-heading">Signature Notes</span>
+                  <ul class="mega-list">
+                    <li><a href="#featured">Figue Salée — Fig Leaf &amp; Salt</a></li>
+                    <li><a href="#featured">Néroli Mineral — Orange Blossom</a></li>
+                    <li><a href="#featured">Cèdre Fumé — Atlas Cedar</a></li>
+                    <li><a href="#featured">Iris Poudré — Florentine Orris</a></li>
+                  </ul>
+                </div>
+
+                <div class="mega-col">
+                  <div class="mega-feature-img">
+                    <img src="https://lh3.googleusercontent.com/aida/ALJJyrCo99SVaIcSVDn_WbYqqQLNO9_5IC3t7ZB8vzkul91zPsASWNGn6UZ-oO2sMbGGib3yeZAXailBYzA9UsHevXKOUyhbeh9ETZKu81qKXBdT4N9jBo-ue98dbiQAmIJsdR7A3LjTlzV6v8T1hwdCdo9ovkhJI7BXL8nCU9_IVAc3yQwdkePvVzn4dIxPoMtxk266GMdyfVmnhppJzEOTW58WnojyDTio-8rhQXxJSjZKG0bIFwWGYuUgM80X1Xrg3w" alt="Frugness Layering Trio travel flacons on travertine">
+                  </div>
+                  <div class="mega-feature-meta">
+                    <div>
+                      <div class="title">Solstice Extrait No. 09</div>
+                      <div class="sub">300 numbered flacons</div>
+                    </div>
+                    <a href="#limited-drop" aria-label="View Solstice Extrait No. 09" class="mega-arrow">
+                      <span class="material-symbols-outlined nav-icon" aria-hidden="true">arrow_forward</span>
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </header>
+
+        <div class="hero-content">
+          <div class="hero-copy">
+            <h1 class="hero-title">
+              Scent <span class="line-two">AFFAIR</span>
+            </h1>
+            <p class="hero-lead">
+              Curated botanical &amp; mineral scents for every moment. Find yours.
+            </p>
+            <a href="#featured" class="btn-secondary">
+              <span>Explore Collection</span>
+              <span class="material-symbols-outlined nav-icon" aria-hidden="true">arrow_forward</span>
+            </a>
+          </div>
+
+          <div class="hero-thumbs">
+            <div class="thumb-stack">
+              <a href="#featured" class="thumb-link">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCTLg4YwJBbA6gfrM43-Wr5FQvy_dqjo7a6oqATBwCnuSAVjQxG3pMEjQvLZLJOdnnNjzAaXdhNjF6ixA3IIP5EQeOP7fR__7qyjxsw-u7eCEixqXOO6tl6jCq9iZ-hQIeaNIPhnaTH5AlSiGiCs6_GOaDmb5eNV08i8SxrJ__1g4zxlqAU6BJP2m1lDANu-MqFE799794QtCogHkCBpNDWMz_ITbudqgv9zGoTMhdlzbt1MmrY0cpupL4H4CpMFF6sIQ" alt="Figue Salée Eau de Parfum">
+              </a>
+              <a href="#featured" class="thumb-link">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCcjCc9gnSfYM8GgO5E3vtGX58WdUv55VaM0wo1CMtMVQrN78iySMM0AnKMFSQUnwyDAT_S7dz085UJmW7M_y2zsPTpKQxJB2dSxPDKQG23Qdt9l32Tz2rWjnKXSTkCyVcb9eudiQuiwrfuHKifp8EFNJ0AsmlEV-fqetjZhNZarvWeqAbj0pd2Z09L2Mx2umK2b7wDuzrMDuJg9F3duICR9vgLh5Peu8oibAO5AZZUjQExoRWchEB_7bpTGt0TJw" alt="Néroli Mineral Eau de Parfum">
+              </a>
+              <a href="#featured" class="thumb-link">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrD_kzdx87VtFYTbHo4AQ0Ph1-yIFF-m2u4faRwIAmZaXAEGQUahBZROmcgAJuFxfXzrLVJRCuqV0EAeRecipJykmPj-rcjkAN3j29MLBEvVno5koKwyBTEFctIA7OkYXyuIupT_hgu3Hpe0B_UpfikO-TYU_Ph7tGt3rGCnRznR01QRQ39rRwkF_MFKkMzGqJtdVqc19tA9hr1xpLiRKM92vkuOWJlUZmNGKSlk9kc7CqOPKKik04xWrAFaSUjn" alt="Cèdre Fumé Eau de Parfum">
+              </a>
+            </div>
+
+            <div class="thumb-pagination">
+              <button type="button" aria-label="Previous fragrance" class="pager-btn">
+                <span class="material-symbols-outlined nav-icon" aria-hidden="true">chevron_left</span>
+              </button>
+              <span class="pager-count">01/04</span>
+              <button type="button" aria-label="Next fragrance" class="pager-btn">
+                <span class="material-symbols-outlined nav-icon" aria-hidden="true">chevron_right</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. CATEGORY CAROUSEL -->
+      <section id="categories" class="section">
+        <div class="container">
+          <div class="section-head">
+            <div class="section-head-left">
+              <h2 class="section-title">Shop by Scent Category</h2>
+              <a href="../collections-desktop/CollectionsDesktop.html" class="section-link">View all 24 fragrances</a>
+            </div>
+
+            <div class="section-head-right">
+              <button id="cat-prev" type="button" aria-label="Previous scent categories" class="pager-btn">
+                <span class="material-symbols-outlined nav-icon" aria-hidden="true">chevron_left</span>
+              </button>
+              <span id="cat-carousel-counter" class="pager-count">01/02</span>
+              <button id="cat-next" type="button" aria-label="Next scent categories" class="pager-btn">
+                <span class="material-symbols-outlined nav-icon" aria-hidden="true">chevron_right</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Slide 1 -->
+          <div id="cat-slide-0" class="cat-slide">
+            <a href="../collections-desktop/CollectionsDesktop.html" class="cat-card">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBNHNK4e7dJGwBbOyUGQn-1VaDNlb07BWG1pxEvBFfwbMfUw-jk8S8TdVc6Z9DacnH6nJZK4mKc1Gr1um2046_wfeV2qHOOoCN4J9GtRZbOnmIeLZIr_pex_UX4gdb7fCQWd1JiLB6Z6G8QeUkjdBtx8MNbOPgRrcFDcR3-vYtGbaXyKKTJj-RGnJ3ua_6vcnlQ0UkDHpzKdQJjcvamIfmV0mPlVHltSKyFynhhvOpmNPw5JnKbohK7" alt="Men's woody and smoked amber fragrance bottle">
+              <div class="cat-card-overlay" aria-hidden="true"></div>
+              <div class="cat-card-meta">
+                <span>Men's New In</span>
+                <span>Shop</span>
+              </div>
+            </a>
+
+            <a href="../collections-desktop/CollectionsDesktop.html" class="cat-card">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDLKKnUzEgwxaXuJ5fYNzgoAHDwAPrAltyP7WNDlpDZPmggGXkH2XTZSpdkPrZNkmu2HVrMphJEuqdxTE-obhvrogscUcLCk2sv8Xc1Twi44hin4CpvMF8s_nfvHW42wCZbhQRp9JKYzIZrG_-KyZbbBFQZ-LkEEAhxGFh2ME6a35Y-ZjRo8mDT8_y1AtRSIBk0zDW4w9eV5wfHzM6_CO4wX38mmw9hU3gl9DCdYYH2pXW9ZywevduXB73G" alt="Women's floral blush-rose fragrance bottle with petals">
+              <div class="cat-card-overlay" aria-hidden="true"></div>
+              <div class="cat-card-meta">
+                <span>Women's New In</span>
+                <span>Shop</span>
+              </div>
+            </a>
+
+            <a href="../collections-desktop/CollectionsDesktop.html" class="cat-card">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCTLg4YwJBbA6gfrM43-Wr5FQvy_dqjo7a6oqATBwCnuSAVjQxG3pMEjQvLZLJOdnnNjzAaXdhNjF6ixA3IIP5EQeOP7fR__7qyjxsw-u7eCEixqXOO6tl6jCq9iZ-hQIeaNIPhnaTH5AlSiGiCs6_GOaDmb5eNV08i8SxrJ__1g4zxlqAU6BJP2m1lDANu-MqFE799794QtCogHkCBpNDWMz_ITbudqgv9zGoTMhdlzbt1MmrY0cpupL4H4CpMFF6sIQ" alt="Unisex Eau de Parfum glass bottles on limestone">
+              <div class="cat-card-overlay" aria-hidden="true"></div>
+              <div class="cat-card-meta">
+                <span>Unisex New In</span>
+                <span>Shop</span>
+              </div>
+            </a>
+          </div>
+
+          <!-- Slide 2 -->
+          <div id="cat-slide-1" class="cat-slide hidden">
+            <a href="../collections-desktop/CollectionsDesktop.html" class="cat-card">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDATnGGMeJoou75A02SZfLfMnzxRJ7cbFD_OdcxHAoz6U-_ZNX1hS32FptalFRcCZ4g5i0INs28gXRORymeSaKJzDxkdlh5k6Rfhl6hYTudj6xGTNz0OojSm24F82bZVrGf5s-0fiCGuBkMqoAm1TrWcgQQkd66ORQpFK1u41ORaVBTlFvfquZCATnYrQHWL--pushWmdLVO5H6duWdCgrYyU39kqA84yRGSuImybono74j0yaOe35STl9qJeaY" alt="Citrus and botanical fragrance bottle with bergamot">
+              <div class="cat-card-overlay" aria-hidden="true"></div>
+              <div class="cat-card-meta">
+                <span>Citrus &amp; Botanical</span>
+                <span>Shop</span>
+              </div>
+            </a>
+
+            <a href="../collections-desktop/CollectionsDesktop.html" class="cat-card">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCGIczW-QNbrgGSGI5sxYLUH3itLmB2WZCaVEk_asx31pK0IhI4hVfGQUz1COFkE0XFv3IdoMrbTdjvqnPhH5XjKESJOqQHs_EnsSihOgJvrAJjpCpyjA36U-fhghqSvwgK_dgsx-1O6jfrBb-a3Yio_JPWqsQfLcDRFgkLlSRYcrN1Ju1_GPCj9rsRcM7CDy8_SlGdnunZFjQJgokMcc_sxJDUDU9RZF2YlCAoPetfEEXv7ABrtus-gBJR" alt="Woody and mineral sandalwood fragrance bottle">
+              <div class="cat-card-overlay" aria-hidden="true"></div>
+              <div class="cat-card-meta">
+                <span>Woody &amp; Mineral</span>
+                <span>Shop</span>
+              </div>
+            </a>
+
+            <a href="../collections-desktop/CollectionsDesktop.html" class="cat-card">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBdsWIt0FGk6lw7EuRmSk_ptvPbOqhHfBfce4KXzxWPUtgUsQj_Ru8fhvnMr24UVPfcmCZo4ICPmEyduxU-mdrgkXkx_8g50qfw-qf5u68x96ExfwwrlECStTrd5ykd0VMj_A6Dud7kUr1cM62Vfd-tKr5Uw2QpHxGWnBh7o6cUJxqVYPwQWXH8Jerlkqs9yZOMo_mut0V1OkOGjiMkXX7zEktVpeobva1G_O8Z7YTDhpmqlsMZdpygsw" alt="Resin and amber extrait flacon in limestone niche">
+              <div class="cat-card-overlay" aria-hidden="true"></div>
+              <div class="cat-card-meta">
+                <span>Resin &amp; Amber</span>
+                <span>Shop</span>
+              </div>
+            </a>
+          </div>
+
+          <!-- Progress Bar -->
+          <div class="carousel-progress" aria-hidden="true">
+            <div id="cat-bar-0" class="bar active"></div>
+            <div id="cat-bar-1" class="bar"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. FEATURED PRODUCTS -->
+      <section id="featured" class="section">
+        <div class="container">
+          <div class="section-head">
+            <h2 class="section-title">Featured Fragrances</h2>
+            <p class="featured-note">Eau de Parfum · 50 ml &amp; 100 ml refillable flacons</p>
+          </div>
+
+          <div class="product-grid">
+            <!-- Product 1 -->
+            <article class="product-card">
+              <div class="product-media">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCTLg4YwJBbA6gfrM43-Wr5FQvy_dqjo7a6oqATBwCnuSAVjQxG3pMEjQvLZLJOdnnNjzAaXdhNjF6ixA3IIP5EQeOP7fR__7qyjxsw-u7eCEixqXOO6tl6jCq9iZ-hQIeaNIPhnaTH5AlSiGiCs6_GOaDmb5eNV08i8SxrJ__1g4zxlqAU6BJP2m1lDANu-MqFE799794QtCogHkCBpNDWMz_ITbudqgv9zGoTMhdlzbt1MmrY0cpupL4H4CpMFF6sIQ" alt="Figue Salée 50 ml glass perfume bottle">
+                <span class="badge badge-sale">Sale</span>
+                <div class="product-actions">
+                  <button type="button" data-fav="Figue Salée" aria-label="Favorite Figue Salée" aria-pressed="false" class="action-square fav">
+                    <span class="material-symbols-outlined nav-icon" aria-hidden="true">favorite</span>
+                  </button>
+                  <button type="button" data-quick-view="Figue Salée" aria-label="Quick view Figue Salée" class="action-square">
+                    <span class="material-symbols-outlined nav-icon" aria-hidden="true">visibility</span>
+                  </button>
+                </div>
+                <button type="button" data-add-bag="Figue Salée" aria-label="Add Figue Salée to bag" class="add-bag-btn">
+                  <span class="material-symbols-outlined nav-icon" aria-hidden="true">local_mall</span>
+                </button>
+              </div>
+              <div class="product-info">
+                <h3 class="product-name">Figue Salée Eau de Parfum</h3>
+                <span class="product-volume">50 ML</span>
+                <div class="product-price-row">
+                  <span class="price-current">$145.00</span>
+                  <span class="price-compare">$165.00</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- Product 2 -->
+            <article class="product-card">
+              <div class="product-media">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCcjCc9gnSfYM8GgO5E3vtGX58WdUv55VaM0wo1CMtMVQrN78iySMM0AnKMFSQUnwyDAT_S7dz085UJmW7M_y2zsPTpKQxJB2dSxPDKQG23Qdt9l32Tz2rWjnKXSTkCyVcb9eudiQuiwrfuHKifp8EFNJ0AsmlEV-fqetjZhNZarvWeqAbj0pd2Z09L2Mx2umK2b7wDuzrMDuJg9F3duICR9vgLh5Peu8oibAO5AZZUjQExoRWchEB_7bpTGt0TJw" alt="Néroli Mineral 50 ml cylindrical perfume bottle">
+                <span class="badge badge-new">New Arrival</span>
+                <div class="product-actions">
+                  <button type="button" data-fav="Néroli Mineral" aria-label="Favorite Néroli Mineral" aria-pressed="false" class="action-square fav">
+                    <span class="material-symbols-outlined nav-icon" aria-hidden="true">favorite</span>
+                  </button>
+                  <button type="button" data-quick-view="Néroli Mineral" aria-label="Quick view Néroli Mineral" class="action-square">
+                    <span class="material-symbols-outlined nav-icon" aria-hidden="true">visibility</span>
+                  </button>
+                </div>
+                <button type="button" data-add-bag="Néroli Mineral" aria-label="Add Néroli Mineral to bag" class="add-bag-btn">
+                  <span class="material-symbols-outlined nav-icon" aria-hidden="true">local_mall</span>
+                </button>
+              </div>
+              <div class="product-info">
+                <h3 class="product-name">Néroli Mineral Eau de Parfum</h3>
+                <span class="product-volume">50 ML</span>
+                <div class="product-price-row">
+                  <span class="price-current">$158.00</span>
+                  <span class="price-compare">$178.00</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- Product 3 -->
+            <article class="product-card">
+              <div class="product-media">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrD_kzdx87VtFYTbHo4AQ0Ph1-yIFF-m2u4faRwIAmZaXAEGQUahBZROmcgAJuFxfXzrLVJRCuqV0EAeRecipJykmPj-rcjkAN3j29MLBEvVno5koKwyBTEFctIA7OkYXyuIupT_hgu3Hpe0B_UpfikO-TYU_Ph7tGt3rGCnRznR01QRQ39rRwkF_MFKkMzGqJtdVqc19tA9hr1xpLiRKM92vkuOWJlUZmNGKSlk9kc7CqOPKKik04xWrAFaSUjn" alt="Cèdre Fumé 100 ml heavy-base glass perfume bottle">
+                <span class="badge badge-preorder">Pre-Order</span>
+                <div class="product-actions">
+                  <button type="button" data-fav="Cèdre Fumé" aria-label="Favorite Cèdre Fumé" aria-pressed="false" class="action-square fav">
+                    <span class="material-symbols-outlined nav-icon" aria-hidden="true">favorite</span>
+                  </button>
+                  <button type="button" data-quick-view="Cèdre Fumé" aria-label="Quick view Cèdre Fumé" class="action-square">
+                    <span class="material-symbols-outlined nav-icon" aria-hidden="true">visibility</span>
+                  </button>
+                </div>
+                <button type="button" data-add-bag="Cèdre Fumé" aria-label="Add Cèdre Fumé to bag" class="add-bag-btn">
+                  <span class="material-symbols-outlined nav-icon" aria-hidden="true">local_mall</span>
+                </button>
+              </div>
+              <div class="product-info">
+                <h3 class="product-name">Cèdre Fumé Eau de Parfum</h3>
+                <span class="product-volume">100 ML</span>
+                <div class="product-price-row">
+                  <span class="price-current">$182.00</span>
+                  <span class="price-compare">$210.00</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- Product 4 -->
+            <article class="product-card">
+              <div class="product-media">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrAQ1kGLVvbEOf_pqwRkMWcZQqH3-xRoUEwQqPwlkk2rxF2Q8xljrXeBUnC0RhMxJR783TwLsJhS-xyKgN3SN70DOFzyGQns_fvmfgA_gNubbSIXqT0M6TdV_4GwvEQaUZq-mY-HI6wqJVYRVBfcLnythCiqxjTs4-R84KGE2tGLhCXIYCZ61nAx2n7BWgKJSxWwXtlb5COOMtsLOtL5PPZjztycMX9mYFwuvNeAMu0PEfoMVfrClWxmMu34ZLXv3GI" alt="Iris Poudré 50 ml frosted glass perfume bottle">
+                <span class="badge badge-out">Stock Out</span>
+                <div class="product-actions">
+                  <button type="button" data-fav="Iris Poudré" aria-label="Favorite Iris Poudré" aria-pressed="false" class="action-square fav">
+                    <span class="material-symbols-outlined nav-icon" aria-hidden="true">favorite</span>
+                  </button>
+                  <button type="button" data-quick-view="Iris Poudré" aria-label="Quick view Iris Poudré" class="action-square">
+                    <span class="material-symbols-outlined nav-icon" aria-hidden="true">visibility</span>
+                  </button>
+                </div>
+                <button type="button" disabled aria-label="Iris Poudré out of stock" title="Stock Out" class="add-bag-btn">
+                  <span class="material-symbols-outlined nav-icon" aria-hidden="true">local_mall</span>
+                </button>
+              </div>
+              <div class="product-info">
+                <h3 class="product-name">Iris Poudré Eau de Parfum</h3>
+                <span class="product-volume">50 ML</span>
+                <div class="product-price-row">
+                  <span class="price-current">$164.00</span>
+                  <span class="price-compare">$185.00</span>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. COLLECTIONS BANNER -->
+      <section id="collections" class="section">
+        <div class="container">
+          <div class="collections-grid">
+            <!-- Featured Collection Card -->
+            <div class="collection-feature">
+              <div class="collection-feature-img">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCo99SVaIcSVDn_WbYqqQLNO9_5IC3t7ZB8vzkul91zPsASWNGn6UZ-oO2sMbGGib3yeZAXailBYzA9UsHevXKOUyhbeh9ETZKu81qKXBdT4N9jBo-ue98dbiQAmIJsdR7A3LjTlzV6v8T1hwdCdo9ovkhJI7BXL8nCU9_IVAc3yQwdkePvVzn4dIxPoMtxk266GMdyfVmnhppJzEOTW58WnojyDTio-8rhQXxJSjZKG0bIFwWGYuUgM80X1Xrg3w" alt="Frugness Layering Trio travel flacons on travertine">
+              </div>
+              <div class="collection-feature-copy">
+                <h2>The Layering Trio</h2>
+                <p>
+                  Three 30 ml travel flacons designed to be worn alone or layered together for an evolving skin scent from morning to dusk.
+                </p>
+                <a href="#featured" class="collection-cta">
+                  <span>Explore Collection</span>
+                  <span class="material-symbols-outlined nav-icon" aria-hidden="true">north_east</span>
+                </a>
+              </div>
+            </div>
+
+            <!-- Two Collapsed Vertical Cards -->
+            <div class="collection-collapsed">
+              <a href="#featured" class="collection-tile">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCTLg4YwJBbA6gfrM43-Wr5FQvy_dqjo7a6oqATBwCnuSAVjQxG3pMEjQvLZLJOdnnNjzAaXdhNjF6ixA3IIP5EQeOP7fR__7qyjxsw-u7eCEixqXOO6tl6jCq9iZ-hQIeaNIPhnaTH5AlSiGiCs6_GOaDmb5eNV08i8SxrJ__1g4zxlqAU6BJP2m1lDANu-MqFE799794QtCogHkCBpNDWMz_ITbudqgv9zGoTMhdlzbt1MmrY0cpupL4H4CpMFF6sIQ" alt="Botanical Wild Fig and Cedar fragrance bottle">
+                <div class="collection-tile-overlay" aria-hidden="true"></div>
+                <div class="collection-tile-content">
+                  <span class="collection-tag">Botanicals</span>
+                  <div class="collection-tile-bottom">
+                    <span class="title">Wild Fig &amp; Cedar</span>
+                    <span class="collection-plus" aria-hidden="true">
+                      <span class="material-symbols-outlined nav-icon">add</span>
+                    </span>
+                  </div>
+                </div>
+              </a>
+
+              <a href="#limited-drop" class="collection-tile">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBdsWIt0FGk6lw7EuRmSk_ptvPbOqhHfBfce4KXzxWPUtgUsQj_Ru8fhvnMr24UVPfcmCZo4ICPmEyduxU-mdrgkXkx_8g50qfw-qf5u68x96ExfwwrlECStTrd5ykd0VMj_A6Dud7kUr1cM62Vfd-tKr5Uw2QpHxGWnBh7o6cUJxqVYPwQWXH8Jerlkqs9yZOMo_mut0V1OkOGjiMkXX7zEktVpeobva1G_O8Z7YTDhpmqlsMZdpygsw" alt="Small-Batch Extraits frosted glass flacon">
+                <div class="collection-tile-overlay" aria-hidden="true"></div>
+                <div class="collection-tile-content">
+                  <span class="collection-tag">Extraits</span>
+                  <div class="collection-tile-bottom">
+                    <span class="title">Small-Batch Editions</span>
+                    <span class="collection-plus" aria-hidden="true">
+                      <span class="material-symbols-outlined nav-icon">add</span>
+                    </span>
+                  </div>
+                </div>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5B. BUILD YOUR BUNDLE -->
+      <section id="bundles" class="section">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <h2 class="section-title">Build Your Ritual Bundle</h2>
+              <p class="featured-note">Pair two or more compositions to unlock up to 20% off your custom set.</p>
+            </div>
+            <a href="../collections-desktop/CollectionsDesktop.html" class="section-link">Shop all scents</a>
+          </div>
+
+          <div class="bundle-layout">
+            <!-- Selectable Bundle Products -->
+            <div class="bundle-products">
+              <!-- Bundle Item 1 -->
+              <article class="bundle-card">
+                <div class="product-media">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrCTLg4YwJBbA6gfrM43-Wr5FQvy_dqjo7a6oqATBwCnuSAVjQxG3pMEjQvLZLJOdnnNjzAaXdhNjF6ixA3IIP5EQeOP7fR__7qyjxsw-u7eCEixqXOO6tl6jCq9iZ-hQIeaNIPhnaTH5AlSiGiCs6_GOaDmb5eNV08i8SxrJ__1g4zxlqAU6BJP2m1lDANu-MqFE799794QtCogHkCBpNDWMz_ITbudqgv9zGoTMhdlzbt1MmrY0cpupL4H4CpMFF6sIQ" alt="Figue Salée 50 ml glass perfume bottle">
+                  <span class="badge badge-sale">Sale</span>
+                  <div class="product-actions">
+                    <button type="button" data-fav="Figue Salée" aria-label="Favorite Figue Salée" aria-pressed="false" class="action-square fav">
+                      <span class="material-symbols-outlined nav-icon" aria-hidden="true">favorite</span>
+                    </button>
+                    <button type="button" data-quick-view="Figue Salée" aria-label="Quick view Figue Salée" class="action-square">
+                      <span class="material-symbols-outlined nav-icon" aria-hidden="true">visibility</span>
+                    </button>
+                  </div>
+                </div>
+                <div class="product-info">
+                  <h3 class="product-name">Figue Salée Eau de Parfum</h3>
+                  <span class="product-volume">50 ML</span>
+                  <div class="product-price-row">
+                    <span class="price-current">$145.00</span>
+                    <span class="price-compare">$165.00</span>
+                  </div>
+                </div>
+                <button type="button" data-bundle-add="Figue Salée" class="bundle-add-btn">Add To Bundle</button>
+              </article>
+
+              <!-- Bundle Item 2 -->
+              <article class="bundle-card">
+                <div class="product-media">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrCcjCc9gnSfYM8GgO5E3vtGX58WdUv55VaM0wo1CMtMVQrN78iySMM0AnKMFSQUnwyDAT_S7dz085UJmW7M_y2zsPTpKQxJB2dSxPDKQG23Qdt9l32Tz2rWjnKXSTkCyVcb9eudiQuiwrfuHKifp8EFNJ0AsmlEV-fqetjZhNZarvWeqAbj0pd2Z09L2Mx2umK2b7wDuzrMDuJg9F3duICR9vgLh5Peu8oibAO5AZZUjQExoRWchEB_7bpTGt0TJw" alt="Néroli Mineral 50 ml cylindrical perfume bottle">
+                  <span class="badge badge-new">New Arrival</span>
+                  <div class="product-actions">
+                    <button type="button" data-fav="Néroli Mineral" aria-label="Favorite Néroli Mineral" aria-pressed="false" class="action-square fav">
+                      <span class="material-symbols-outlined nav-icon" aria-hidden="true">favorite</span>
+                    </button>
+                    <button type="button" data-quick-view="Néroli Mineral" aria-label="Quick view Néroli Mineral" class="action-square">
+                      <span class="material-symbols-outlined nav-icon" aria-hidden="true">visibility</span>
+                    </button>
+                  </div>
+                </div>
+                <div class="product-info">
+                  <h3 class="product-name">Néroli Mineral Eau de Parfum</h3>
+                  <span class="product-volume">50 ML</span>
+                  <div class="product-price-row">
+                    <span class="price-current">$158.00</span>
+                    <span class="price-compare">$178.00</span>
+                  </div>
+                </div>
+                <button type="button" data-bundle-add="Néroli Mineral" class="bundle-add-btn">Add To Bundle</button>
+              </article>
+
+              <!-- Bundle Item 3 -->
+              <article class="bundle-card">
+                <div class="product-media">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrD_kzdx87VtFYTbHo4AQ0Ph1-yIFF-m2u4faRwIAmZaXAEGQUahBZROmcgAJuFxfXzrLVJRCuqV0EAeRecipJykmPj-rcjkAN3j29MLBEvVno5koKwyBTEFctIA7OkYXyuIupT_hgu3Hpe0B_UpfikO-TYU_Ph7tGt3rGCnRznR01QRQ39rRwkF_MFKkMzGqJtdVqc19tA9hr1xpLiRKM92vkuOWJlUZmNGKSlk9kc7CqOPKKik04xWrAFaSUjn" alt="Cèdre Fumé 100 ml heavy-base glass perfume bottle">
+                  <span class="badge badge-preorder">Pre-Order</span>
+                  <div class="product-actions">
+                    <button type="button" data-fav="Cèdre Fumé" aria-label="Favorite Cèdre Fumé" aria-pressed="false" class="action-square fav">
+                      <span class="material-symbols-outlined nav-icon" aria-hidden="true">favorite</span>
+                    </button>
+                    <button type="button" data-quick-view="Cèdre Fumé" aria-label="Quick view Cèdre Fumé" class="action-square">
+                      <span class="material-symbols-outlined nav-icon" aria-hidden="true">visibility</span>
+                    </button>
+                  </div>
+                </div>
+                <div class="product-info">
+                  <h3 class="product-name">Cèdre Fumé Eau de Parfum</h3>
+                  <span class="product-volume">100 ML</span>
+                  <div class="product-price-row">
+                    <span class="price-current">$182.00</span>
+                    <span class="price-compare">$210.00</span>
+                  </div>
+                </div>
+                <button type="button" data-bundle-add="Cèdre Fumé" class="bundle-add-btn">Add To Bundle</button>
+              </article>
+
+              <!-- Bundle Item 4 -->
+              <article class="bundle-card">
+                <div class="product-media">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrCo99SVaIcSVDn_WbYqqQLNO9_5IC3t7ZB8vzkul91zPsASWNGn6UZ-oO2sMbGGib3yeZAXailBYzA9UsHevXKOUyhbeh9ETZKu81qKXBdT4N9jBo-ue98dbiQAmIJsdR7A3LjTlzV6v8T1hwdCdo9ovkhJI7BXL8nCU9_IVAc3yQwdkePvVzn4dIxPoMtxk266GMdyfVmnhppJzEOTW58WnojyDTio-8rhQXxJSjZKG0bIFwWGYuUgM80X1Xrg3w" alt="Atelier Discovery Vault travel vials">
+                  <span class="badge badge-new">Travel Set</span>
+                  <div class="product-actions">
+                    <button type="button" data-fav="Atelier Discovery Vault" aria-label="Favorite Atelier Discovery Vault" aria-pressed="false" class="action-square fav">
+                      <span class="material-symbols-outlined nav-icon" aria-hidden="true">favorite</span>
+                    </button>
+                    <button type="button" data-quick-view="Atelier Discovery Vault" aria-label="Quick view Atelier Discovery Vault" class="action-square">
+                      <span class="material-symbols-outlined nav-icon" aria-hidden="true">visibility</span>
+                    </button>
+                  </div>
+                </div>
+                <div class="product-info">
+                  <h3 class="product-name">Atelier Discovery Vault</h3>
+                  <span class="product-volume">5 × 10 ML</span>
+                  <div class="product-price-row">
+                    <span class="price-current">$135.00</span>
+                    <span class="price-compare">$160.00</span>
+                  </div>
+                </div>
+                <button type="button" data-bundle-add="Atelier Discovery Vault" class="bundle-add-btn">Add To Bundle</button>
+              </article>
+            </div>
+
+            <!-- Bundle Summary Panel -->
+            <aside class="bundle-summary">
+              <h3>Your Bundle</h3>
+
+              <div class="bundle-tier-box">
+                <p id="bundle-tier-msg" class="bundle-tier-msg">
+                  <strong>10% off unlocked!</strong> Add <strong>1</strong> more for <strong>20% off!</strong>
+                </p>
+                <div class="bundle-progress-wrap">
+                  <div class="bundle-progress-track">
+                    <div id="bundle-tier-bar" class="bundle-progress-fill"></div>
+                  </div>
+                  <div class="bundle-milestone m1">
+                    <span id="bundle-dot-1" class="bundle-dot active"></span>
+                    <span>10% off</span>
+                  </div>
+                  <div class="bundle-milestone m2">
+                    <span id="bundle-dot-2" class="bundle-dot"></span>
+                    <span>20% off</span>
+                  </div>
+                </div>
+              </div>
+
+              <div id="bundle-selected-list" class="bundle-selected-list">
+                <div class="bundle-item">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrCTLg4YwJBbA6gfrM43-Wr5FQvy_dqjo7a6oqATBwCnuSAVjQxG3pMEjQvLZLJOdnnNjzAaXdhNjF6ixA3IIP5EQeOP7fR__7qyjxsw-u7eCEixqXOO6tl6jCq9iZ-hQIeaNIPhnaTH5AlSiGiCs6_GOaDmb5eNV08i8SxrJ__1g4zxlqAU6BJP2m1lDANu-MqFE799794QtCogHkCBpNDWMz_ITbudqgv9zGoTMhdlzbt1MmrY0cpupL4H4CpMFF6sIQ" alt="Figue Salée Eau de Parfum">
+                  <div class="bundle-item-info">
+                    <span class="bundle-item-name">Figue Salée Eau de Parfum</span>
+                    <span class="bundle-item-price">$145.00</span>
+                  </div>
+                  <button type="button" data-bundle-remove="0" aria-label="Remove Figue Salée Eau de Parfum from bundle" class="bundle-remove">
+                    <span class="material-symbols-outlined nav-icon" aria-hidden="true">close</span>
+                  </button>
+                </div>
+                <div class="bundle-item">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrCcjCc9gnSfYM8GgO5E3vtGX58WdUv55VaM0wo1CMtMVQrN78iySMM0AnKMFSQUnwyDAT_S7dz085UJmW7M_y2zsPTpKQxJB2dSxPDKQG23Qdt9l32Tz2rWjnKXSTkCyVcb9eudiQuiwrfuHKifp8EFNJ0AsmlEV-fqetjZhNZarvWeqAbj0pd2Z09L2Mx2umK2b7wDuzrMDuJg9F3duICR9vgLh5Peu8oibAO5AZZUjQExoRWchEB_7bpTGt0TJw" alt="Néroli Mineral Eau de Parfum">
+                  <div class="bundle-item-info">
+                    <span class="bundle-item-name">Néroli Mineral Eau de Parfum</span>
+                    <span class="bundle-item-price">$158.00</span>
+                  </div>
+                  <button type="button" data-bundle-remove="1" aria-label="Remove Néroli Mineral Eau de Parfum from bundle" class="bundle-remove">
+                    <span class="material-symbols-outlined nav-icon" aria-hidden="true">close</span>
+                  </button>
+                </div>
+              </div>
+
+              <div class="bundle-total-wrap">
+                <div class="bundle-total-row">
+                  <span class="label">Total</span>
+                  <div class="bundle-total-prices">
+                    <span id="bundle-compare-total" class="bundle-compare-total">$303.00</span>
+                    <span id="bundle-total" class="bundle-total">$272.70 USD</span>
+                  </div>
+                </div>
+                <button id="bundle-submit-btn" type="button" class="bundle-submit-btn">Add Bundle To Cart</button>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. COUNTDOWN TIMER -->
+      <section id="limited-drop" class="countdown-section">
+        <div class="container">
+          <div class="countdown-layout">
+            <div class="countdown-copy">
+              <span class="countdown-eyebrow">Limited Seasonal Batch · 300 numbered flacons</span>
+              <h2>Solstice Extrait No. 09 Drops Soon</h2>
+            </div>
+
+            <div class="countdown-clock">
+              <div class="countdown-unit">
+                <span id="cd-days" class="countdown-num">04</span>
+                <span class="countdown-label">Days</span>
+              </div>
+              <div class="countdown-unit">
+                <span id="cd-hours" class="countdown-num">11</span>
+                <span class="countdown-label">Hrs</span>
+              </div>
+              <div class="countdown-unit">
+                <span id="cd-mins" class="countdown-num">41</span>
+                <span class="countdown-label">Mins</span>
+              </div>
+              <div class="countdown-unit">
+                <span id="cd-secs" class="countdown-num seconds">36</span>
+                <span class="countdown-label">Secs</span>
+              </div>
+            </div>
+
+            <button type="button" class="btn-primary">Reserve Limited Bottle — $210</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7. LOOKBOOK -->
+      <section id="lookbook" class="section">
+        <div class="container">
+          <div class="lookbook-layout">
+            <div class="lookbook-nav">
+              <div class="lookbook-tabs">
+                <button type="button" data-lookbook-index="0" class="lookbook-tab-btn active">Morning Linen</button>
+                <button type="button" data-lookbook-index="1" class="lookbook-tab-btn">Atelier Notes</button>
+                <button type="button" data-lookbook-index="2" class="lookbook-tab-btn">Travertine &amp; Fig</button>
+                <button type="button" data-lookbook-index="3" class="lookbook-tab-btn">Botanical Trials</button>
+                <button type="button" data-lookbook-index="4" class="lookbook-tab-btn">Solstice Resin</button>
+              </div>
+
+              <div class="lookbook-pagination">
+                <button id="lookbook-prev" type="button" aria-label="Previous lookbook story" class="pager-btn">
+                  <span class="material-symbols-outlined nav-icon" aria-hidden="true">chevron_left</span>
+                </button>
+                <span id="lookbook-counter" class="pager-count">01/05</span>
+                <button id="lookbook-next" type="button" aria-label="Next lookbook story" class="pager-btn">
+                  <span class="material-symbols-outlined nav-icon" aria-hidden="true">chevron_right</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="lookbook-feature">
+              <div class="lookbook-image-wrap">
+                <img id="lookbook-image" src="https://lh3.googleusercontent.com/aida/ALJJyrC8_RwhEDsfEq1JdmgDSiwQl8z16NVWvSEByCiJe5DYldLTe8Ws_aU4CVAA4bZeZwJ1Pq15URlpZTPcAP6dIEPB70Tm_j48UF58xjy_MZh4B1qNTCvOUWeTU98_FUQroC74duqfniZgkSr4_By1s4sUNWMIWuQGgk12X-0UZ3uVfbK-hVw8XSDpr2n89qU6n-UPJZc8bDLqujCeG4HJmNAHlgnSbMFWuBybr7eMKu2lX1aqCHVJw3siUGg" alt="Open linen fragrance journal with perfume flacon and botanical sprigs">
+              </div>
+              <div class="lookbook-caption-row">
+                <p id="lookbook-caption" class="lookbook-caption">
+                  Modern, botanical, &amp; small-batch perfumery crafted in Grasse.
+                </p>
+                <a href="#featured" aria-label="Explore featured fragrances" class="lookbook-arrow">
+                  <span class="material-symbols-outlined nav-icon" aria-hidden="true">arrow_forward</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7B. SHOP THE LOOK -->
+      <section id="shop-the-look" class="stl-section">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <h2 class="section-title">Shop the Look</h2>
+              <p class="featured-note">Select a hotspot in the atelier scene to inspect and shop each composition.</p>
+            </div>
+            <a href="../collections-desktop/CollectionsDesktop.html" class="section-link">Explore All Scents</a>
+          </div>
+
+          <div class="stl-layout">
+            <div class="stl-image">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBGCUbHQYrNjx8sZ107zbryDIWAn_DCz3JdfoXthsskGzq0EL6nG83cK7HO45GxwiDeS_Wm2_t4OpQM6Tfj9lvujtAPVl8kBNBZIQPbmNBGncFqaHmFeRpbTdjeDYKH0_V9sitTbDH0HVhiiXTsAejXXDR_mwdHA6XFA9FNu4msXmHPv2aoSQCY7_3qmjCdEZ12IzHwusNQ2yu6Fq5aLtIe79MXfzOm754kqPtuWyTjL3xDUij-5nMFJ9YgwyEVD-8" alt="Frugness atelier travertine still life with signature flacons and botanicals">
+
+              <button type="button" data-stl-hotspot="0" aria-label="Inspect Figue Salée in lookbook" aria-pressed="true" class="stl-hotspot hotspot-0 active">
+                <span class="dot"></span>
+              </button>
+              <button type="button" data-stl-hotspot="1" aria-label="Inspect Atelier Discovery Vault in lookbook" aria-pressed="false" class="stl-hotspot hotspot-1">
+                <span class="dot"></span>
+              </button>
+              <button type="button" data-stl-hotspot="2" aria-label="Inspect Cèdre Fumé in lookbook" aria-pressed="false" class="stl-hotspot hotspot-2">
+                <span class="dot"></span>
+              </button>
+            </div>
+
+            <div class="stl-spotlight">
+              <div class="stl-spotlight-top">
+                <div class="stl-spotlight-head">
+                  <span id="stl-counter" class="stl-counter">In This Scene · 01/03</span>
+                  <div class="stl-pills">
+                    <button type="button" data-stl-pill="0" class="stl-pill active">1</button>
+                    <button type="button" data-stl-pill="1" class="stl-pill">2</button>
+                    <button type="button" data-stl-pill="2" class="stl-pill">3</button>
+                  </div>
+                </div>
+
+                <div class="stl-product-img">
+                  <img id="stl-image" src="https://lh3.googleusercontent.com/aida/ALJJyrCTLg4YwJBbA6gfrM43-Wr5FQvy_dqjo7a6oqATBwCnuSAVjQxG3pMEjQvLZLJOdnnNjzAaXdhNjF6ixA3IIP5EQeOP7fR__7qyjxsw-u7eCEixqXOO6tl6jCq9iZ-hQIeaNIPhnaTH5AlSiGiCs6_GOaDmb5eNV08i8SxrJ__1g4zxlqAU6BJP2m1lDANu-MqFE799794QtCogHkCBpNDWMz_ITbudqgv9zGoTMhdlzbt1MmrY0cpupL4H4CpMFF6sIQ" alt="Figue Salée Eau de Parfum">
+                </div>
+
+                <div class="stl-product-meta">
+                  <span id="stl-volume" class="stl-volume">50 ML</span>
+                  <h3 id="stl-title" class="stl-title">Figue Salée Eau de Parfum</h3>
+                  <p id="stl-notes" class="stl-notes">Crushed fig leaf, sea salt, white cedar</p>
+                  <span id="stl-price" class="stl-price">$145.00</span>
+                </div>
+              </div>
+
+              <div class="stl-actions">
+                <button id="stl-add-btn" type="button" class="stl-add-btn">
+                  <span class="material-symbols-outlined nav-icon" aria-hidden="true">local_mall</span>
+                  <span>Add to Bag</span>
+                </button>
+                <button id="stl-qv-btn" type="button" aria-label="Quick view selected lookbook item" class="stl-qv-btn">
+                  <span class="material-symbols-outlined nav-icon" aria-hidden="true">visibility</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 8. NEWSLETTER -->
+      <section id="newsletter" class="newsletter-section">
+        <div class="container">
+          <div class="newsletter-banner">
+            <div class="newsletter-copy">
+              <h2>Receive 10% Off Your First Bottle</h2>
+              <p>
+                Early access to small-batch harvests, seasonal extrait drops, and notes from our Paris studio.
+              </p>
+            </div>
+
+            <div class="newsletter-form-wrap">
+              <form id="newsletter-form" class="newsletter-form">
+                <div class="newsletter-input-row">
+                  <input id="newsletter-email" type="email" required aria-label="Email address" placeholder="Enter your email address" inputmode="email">
+                  <button type="submit" aria-label="Subscribe to newsletter" class="newsletter-submit">
+                    <span class="material-symbols-outlined nav-icon" aria-hidden="true">send</span>
+                  </button>
+                </div>
+              </form>
+              <span class="newsletter-small">Complimentary 2 ml discovery vial with every first order.</span>
+              <p id="newsletter-feedback" class="newsletter-feedback hidden" role="status"></p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 9. SHOP FEATURES -->
+      <section aria-label="Shop features" class="features-section">
+        <div class="container">
+          <div class="features-header">
+            <h2>Shop Features</h2>
+          </div>
+
+          <div class="features-grid">
+            <div class="feature-card">
+              <span class="feature-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M9 3h6"></path>
+                  <path d="M10 3v4l-4 10a2 2 0 0 0 1.8 3h8.4a2 2 0 0 0 1.8-3l-4-10V3"></path>
+                  <path d="M7.5 14h9"></path>
+                </svg>
+              </span>
+              <div>
+                <h3>Complimentary 2 ml Vial</h3>
+                <p>Test your scent on skin with a matching sample before unsealing the full flacon.</p>
+              </div>
+            </div>
+
+            <div class="feature-card">
+              <span class="feature-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M16.5 9.4 7.55 4.24"></path>
+                  <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path>
+                  <polyline points="3.29 7 12 12 20.71 7"></polyline>
+                  <line x1="12" y1="22" x2="12" y2="12"></line>
+                </svg>
+              </span>
+              <div>
+                <h3>Free Shipping Over $120</h3>
+                <p>Carbon-neutral courier delivery dispatched directly from our Paris studio.</p>
+              </div>
+            </div>
+
+            <div class="feature-card">
+              <span class="feature-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8"></path>
+                  <path d="M21 3v5h-5"></path>
+                  <path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16"></path>
+                  <path d="M8 16H3v5"></path>
+                </svg>
+              </span>
+              <div>
+                <h3>Refillable Glassware</h3>
+                <p>Return empty flacons in-studio or by post for a 20% atelier refill credit.</p>
+              </div>
+            </div>
+
+            <div class="feature-card">
+              <span class="feature-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                  <path d="m9 12 2 2 4-4"></path>
+                </svg>
+              </span>
+              <div>
+                <h3>30-Day Scent Guarantee</h3>
+                <p>Exchange or return any sealed full-size bottle within 30 days of delivery.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- 10. FOOTER -->
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <span class="brand-name">Frugness</span>
+            <p>
+              A Parisian fragrance studio crafting unexpected gourmand and mineral compositions for quiet, everyday rituals.
+            </p>
+            <div class="social-row" aria-label="Social media">
+              <a href="#" aria-label="Instagram" class="social-link">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                  <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                  <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                </svg>
+              </a>
+              <a href="#" aria-label="Pinterest" class="social-link">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M8 20l4-9"></path>
+                  <path d="M10.7 14c.437 1.263 1.43 2 2.55 2c2.071 0 3.75 -1.554 3.75 -4a5 5 0 1 0 -9.7 1.7"></path>
+                  <circle cx="12" cy="12" r="9"></circle>
+                </svg>
+              </a>
+              <a href="#" aria-label="TikTok" class="social-link">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5"></path>
+                </svg>
+              </a>
+              <a href="#" aria-label="YouTube" class="social-link">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="2" y="5" width="20" height="14" rx="4"></rect>
+                  <polygon points="10 9 15 12 10 15 10 9"></polygon>
+                </svg>
+              </a>
+            </div>
+          </div>
+
+          <div class="footer-col">
+            <h3>Shop</h3>
+            <ul class="footer-links">
+              <li><a href="#featured">Eau de Parfum</a></li>
+              <li><a href="#collections">Discovery Sets</a></li>
+              <li><a href="#limited-drop">Limited Extraits</a></li>
+              <li><a href="#categories">Refillable Flacons</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h3>Atelier</h3>
+            <ul class="footer-links">
+              <li><a href="#lookbook">Autumn Lookbook</a></li>
+              <li><a href="#categories">Ingredient Sourcing</a></li>
+              <li><a href="#newsletter">Paris Flagship</a></li>
+              <li><a href="#newsletter">Scent Journal</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h3>Customer Care</h3>
+            <ul class="footer-links">
+              <li><a href="#newsletter">Shipping &amp; Returns</a></li>
+              <li><a href="#newsletter">Bottle Refill Program</a></li>
+              <li><a href="#newsletter">Contact Concierge</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col footer-newsletter">
+            <h3>Newsletter</h3>
+            <p>Private invitations to seasonal macerations and atelier releases.</p>
+            <form id="footer-newsletter-form" class="footer-newsletter-form">
+              <div class="footer-input-row">
+                <input id="footer-newsletter-email" type="email" required aria-label="Footer newsletter email" placeholder="Email address" inputmode="email">
+                <button type="submit" aria-label="Join newsletter" class="footer-submit">
+                  <span class="material-symbols-outlined nav-icon" aria-hidden="true">arrow_forward</span>
+                </button>
+              </div>
+            </form>
+            <p id="footer-newsletter-feedback" class="footer-feedback hidden" role="status"></p>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <div class="footer-bottom-left">
+            <span>© 2026 Frugness Fragrance Studio. All rights reserved.</span>
+            <div class="footer-legal">
+              <a href="#">Privacy</a>
+              <a href="#">Terms</a>
+              <a href="#">Accessibility</a>
+            </div>
+          </div>
+
+          <div class="payment-row" aria-label="Accepted payment methods">
+            <span class="payment-badge">VISA</span>
+            <span class="payment-badge">MASTERCARD</span>
+            <span class="payment-badge">AMEX</span>
+            <span class="payment-badge">APPLE PAY</span>
+            <span class="payment-badge">SHOP PAY</span>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- SEARCH POPUP MODAL -->
+  <div id="search-modal" role="dialog" aria-modal="true" aria-labelledby="search-modal-title" class="modal-overlay hidden">
+    <div class="search-dialog">
+      <div class="search-dialog-head">
+        <h2 id="search-modal-title">Search Fragrances</h2>
+        <button id="search-close" type="button" aria-label="Close search" class="modal-close">
+          <span class="material-symbols-outlined nav-icon" aria-hidden="true">close</span>
+        </button>
+      </div>
+
+      <div class="search-input-row">
+        <span class="material-symbols-outlined icon" aria-hidden="true">search</span>
+        <input id="search-input" type="search" aria-label="Search fragrances by name or note" placeholder="Search by fragrance, note, or family...">
+      </div>
+
+      <div class="search-chips">
+        <span class="search-chips-label">Popular:</span>
+        <button type="button" data-search-chip="Figue" class="search-chip">Fig Leaf</button>
+        <button type="button" data-search-chip="Néroli" class="search-chip">Neroli</button>
+        <button type="button" data-search-chip="Cèdre" class="search-chip">Atlas Cedar</button>
+        <button type="button" data-search-chip="Iris" class="search-chip">Florentine Orris</button>
+      </div>
+
+      <div id="search-results" class="search-results"></div>
+    </div>
+  </div>
+
+  <!-- CART DRAWER -->
+  <div id="cart-drawer" role="dialog" aria-modal="true" aria-labelledby="cart-drawer-title" class="drawer-overlay hidden">
+    <div class="cart-drawer">
+      <div class="cart-drawer-top">
+        <div class="cart-drawer-head">
+          <h2 id="cart-drawer-title">Your Bag (<span id="drawer-bag-count" class="bag-count">2</span>)</h2>
+          <button id="cart-close" type="button" aria-label="Close bag" class="modal-close">
+            <span class="material-symbols-outlined nav-icon" aria-hidden="true">close</span>
+          </button>
+        </div>
+
+        <div class="shipping-progress-box">
+          <div class="shipping-progress-row">
+            <span>Complimentary shipping unlocked</span>
+            <span class="amount">$120+</span>
+          </div>
+          <div class="shipping-progress-track">
+            <div class="shipping-progress-fill"></div>
+          </div>
+        </div>
+
+        <div id="cart-items" class="cart-items"></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

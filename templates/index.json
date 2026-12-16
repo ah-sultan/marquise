@@ -1,17 +1,14 @@
-
 {
-    "sections": {
-        "main": {
-            "type": "hero",
-            "settings": {
-                "heading": "Welcome to Our Store",
-                "subheading": "Discover our amazing products",
-                "button_text": "Shop Now",
-                "button_link": "/collections/all"
-        },
-        }
-    },
-    "order": [
-        "main"
-    ]
+  "sections": {
+    "main": {
+      "type": "hero",
+      "settings": {
+        "heading": "Welcome to Our Store",
+        "subheading": "Discover our amazing products",
+        "button_text": "Shop Now",
+        "button_link": "/collections/all"
+      }
+    }
+  },
+  "order": ["main"]
 }

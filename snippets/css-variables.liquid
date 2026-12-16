@@ -1,49 +1,50 @@
-{% doc %}
-  Renders a responsive image that might be wrapped in a link.
+{% style %}
+  {% unless settings.body_font.system? %}
+    {{ settings.body_font | font_face: font_display: 'swap' }}
+  {% endunless %}
+  {% unless settings.heading_font.system? %}
+    {{ settings.heading_font | font_face: font_display: 'swap' }}
+  {% endunless %}
 
-  When `width`, `height` and `crop` are provided, the image will be rendered
-  with a fixed aspect ratio.
+    :root {
+    --color-primary: {{ settings.color_primary }};
+    --color-secondary: {{ settings.color_secondary }};
+    --color-background: {{ settings.color_background }};
+    --color-text: {{ settings.color_text }};
+    --color-border: {{ settings.color_border }};
+    --color-success: {{ settings.color_success }};
+    --color-warning: {{ settings.color_warning }};
+    --color-error: {{ settings.color_error }};
+    /* FONTS FAMILY */
+    --font-heading: {{ settings.heading_font.family }}, {{ settings.heading_font.fallback_families }};
+    --font-body: {{ settings.body_font.family }}, {{ settings.body_font.fallback_families }};
 
-  Serves as an example of how to use the `image_url` filter and `image_tag` filter
-  as well as how you can use LiquidDoc to document your code.
+    {% comment %} HEADINGS h1-h6 {% endcomment %}
+    {% for i in (1..6) %}
+      {% assign prefix = 'h' | append: i %}
+      {% assign size_key = prefix | append: '_size' %}
+      {% assign weight_key = prefix | append: '_weight' %}
+      {% assign lh_key = prefix | append: '_line_height' %}
+      {% assign ls_key = prefix | append: '_letter_spacing' %}
+      {% assign case_key = prefix | append: '_case' %}
 
-  @param {image} image - The image to be rendered
-  @param {string} [url] - An optional destination URL for the image
-  @param {string} [class] - Optional class to be added to the image wrapper
-  @param {number} [width] - The highest resolution width of the image to be rendered
-  @param {number} [height] - The highest resolution height of the image to be rendered
-  @param {string} [crop] - The crop position of the image
+      --{{ prefix }}-size: {{ settings[size_key] }}px;
+      --{{ prefix }}-weight: {{ settings[weight_key] }};
+      --{{ prefix }}-line-height: {{ settings[lh_key] | divided_by: 100.0 }};
+      --{{ prefix }}-letter-spacing: {{ settings[ls_key] | times: 0.01 }}em;
+      --{{ prefix }}-case: {{ settings[case_key] }};
+    {% endfor %}
 
-  @example
-  {% render 'image', image: product.featured_image %}
-  {% render 'image', image: product.featured_image, url: product.url %}
-  {% render 'image',
-    class: 'product__image',
-    image: product.featured_image,
-    url: product.url,
-    width: 1200,
-    height: 800,
-    crop: 'center',
-  %}
-{% enddoc %}
+    {% comment %} BODY {% endcomment %}
+    --body-size: {{ settings.body_size }}px;
+    --body-weight: {{ settings.body_weight }};
+    --body-line-height: {{ settings.body_line_height | divided_by: 100.0 }};
+    --body-letter-spacing: {{ settings.body_letter_spacing | times: 0.01 }}em;
 
-{% liquid
-  unless height
-    assign width = width | default: image.width
-  endunless
-
-  if url
-    assign wrapper = 'a'
-  else
-    assign wrapper = 'div'
-  endif
-%}
-
-<{{ wrapper }}
-  class="image {{ class }}"
-  {% if url %}
-    href="{{ url }}"
-  {% endif %}
->
-  {{ image | image_url: width: width, height: height, crop: crop | image_tag }}
-</{{ wrapper }}>
+    {% comment %} LAYOUT {% endcomment %}
+    --page-width: {{ settings.page_width }}px;
+    --page-margin: {{ settings.page_padding }}px;
+    --section-padding: {{ settings.section_padding }}px;
+    --section-margin: {{ settings.section_margin }}px;
+  }
+{% endstyle %}
