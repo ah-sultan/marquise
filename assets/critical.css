@@ -24,8 +24,14 @@ video,
 canvas,
 svg {
   display: block;
-  max-width: 100%;
   height: auto;
+
+}
+.theme-icon{
+  width: 24px;
+  height: auto;
+  color: currentColor;
+  stroke: currentColor;
 }
 
 input,
@@ -35,7 +41,17 @@ select {
   border-radius: var(--style-border-radius-inputs);
 }
 
-select {
+button,button:focus ,button:active,button:focus-visible,button:focus-within, button:hover {
+
+  border-radius: 0;
+  background: transparent;
+  border: 0;
+  outline: 0;
+  box-shadow: none;
+  color: inherit;
+
+  
+}select {
   background-color: var(--color-background);
   color: currentcolor;
 }

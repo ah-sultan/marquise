@@ -61,6 +61,41 @@
         "background_color": "Background color",
         "text_color": "Text color"
       }
+    },
+
+    "header": {
+      "name": "Header",
+      "content": {
+        "header": "Contents",
+        "logo_label": "Add your logo (SVG, PNG, JPG)",
+        "logo_width_label": "Logo width"
+      },
+      "settings": {
+        "header": "Header Settings",
+        "show_search": "Show search",
+        "show_cart": "Show cart",
+        "show_account": "Show account",
+        "header_icon_size": "Header Icon Width"
+      }
+    },
+    "header_nav": {
+      "name": "Header Navigation",
+      "sub_menu": "Sub menu",
+      "mega_menu": {
+        "header": "Mega menu",
+        "trigger": "Mega menu trigger (menu item title)",
+        "column": {
+          "heading": "Column heading",
+          "links": "Link list"
+        },
+        "feature": {
+          "header": "Feature Header",
+          "image": "Image",
+          "title": "Add Title Here",
+          "subtitle": "Add Subtitle Here",
+          "link": "add link here"
+        }
+      }
     }
   }
 }

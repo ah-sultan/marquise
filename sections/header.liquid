@@ -1,0 +1,235 @@
+{% assign header_icon_size = section.settings.header_icon_size | default: 24 %}
+
+<header class="header" id="header">
+  <div class="header__inner">
+    {% comment %} LOGO {% endcomment %}
+    <div class="header__logo">
+      <a href="{{ shop.url }}" class="header__logo-link">
+        {% if section.settings.header_logo != blank %}
+          <img
+            class="header__logo-img"
+            src="{{ section.settings.header_logo | image_url: width: section.settings.header_logo_width }}"
+            alt="{{ shop.name }}"
+            width="{{ section.settings.header_logo_width }}"
+            height="auto"
+            loading="eager"
+          >
+        {% else %}
+          <span class="header__logo-text">{{ shop.name }}</span>
+        {% endif %}
+      </a>
+    </div>
+
+    {% comment %} ACTIONS {% endcomment %}
+    <div class="header__actions">
+      {% if section.settings.show_search %}
+        <button
+          id="search-trigger"
+          type="button"
+          class="header_action--btn header_action--search"
+          aria-label="Search fragrances"
+        >
+          {% render 'icon', icon_name: 'search' %}
+        </button>
+      {% endif %}
+
+      {% if section.settings.show_account %}
+        <button
+          type="button"
+          class="header_action--btn header_action--account"
+          aria-label="Account"
+        >
+          {% render 'icon', icon_name: 'account' %}
+        </button>
+      {% endif %}
+
+      {% if section.settings.show_cart %}
+        <button id="bag-button" type="button" class="header_action--btn header_action--cart">
+          {% render 'icon', icon_name: 'cart' %}
+          <span class="header__bag-label">
+            Bag (<span id="bag-count" class="header__bag-count">{{ cart.item_count }}</span>)
+          </span>
+        </button>
+      {% endif %}
+
+      {% comment %} MOBILE MENU TOGGLE {% endcomment %}
+      <button
+        type="button"
+        class="header_mobile-menu-toggler"
+        aria-expanded="false"
+        aria-controls="mobile-menu"
+        aria-label="Open menu"
+      >
+        <span class="header__burger" aria-hidden="true"></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+{% style %}
+  .header {
+    position: relative;
+    z-index: 30;
+    color: var(--color-background);
+    background: var(--color-primary);
+  }
+
+  .header__inner {
+    max-width: var(--page-width);
+    height: auto;
+    margin-inline: auto;
+    padding: 16px var(--page-margin);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-xl);
+  }
+
+  .header__logo-link {
+    display: flex;
+    align-items: center;
+    color: inherit;
+    text-decoration: none;
+  }
+
+  .header__logo-img {
+    display: block;
+    max-width: {{ section.settings.header_logo_width }}px;
+    height: auto;
+  }
+
+  .header__logo-text {
+    font-family: var(--font-heading);
+    font-size: 24px;
+    font-weight: 500;
+    letter-spacing: -0.02em;
+  }
+
+  .header__actions {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    flex-shrink: 0;
+  }
+
+  .header_action--btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    gap: 0.375rem;
+    height: 2rem;
+    padding: 0;
+    color: inherit;
+    background: transparent;
+    border: 0;
+    cursor: pointer;
+  }
+
+    .header_action--btn svg {
+    display: block;
+    flex-shrink: 0;
+    width: {{ section.settings.header_icon_size }}px;
+    height: {{ section.settings.header_icon_size }}px;
+  }
+
+  .header_action--cart {
+    padding-inline: 0.5rem;
+    font-family: var(--font-body);
+    font-size: 12px;
+  }
+
+  .header__bag-count {
+    font-size: 12px;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .header_mobile-menu-toggler {
+    display: none;
+    width: 2rem;
+    height: 2rem;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+    color: inherit;
+    background: transparent;
+    border: 0;
+    cursor: pointer;
+  }
+
+  .header__burger {
+    position: relative;
+    display: block;
+    width: 20px;
+    height: 1.5px;
+    background: currentColor;
+  }
+
+  @media (max-width: 989px) {
+    .header_action--search,
+    .header_action--account,
+    .header__bag-label {
+      display: none;
+    }
+
+    .header_mobile-menu-toggler {
+      display: inline-flex;
+    }
+
+    .header_action--cart {
+      width: 2rem;
+      padding: 0;
+    }
+
+    .header__inner {
+      height: 4rem;
+      gap: var(--space-md);
+    }
+
+    .header__logo-img {
+      max-width: min(100%, 120px);
+    }
+  }
+
+  @media (max-width: 480px) {
+    .header__inner {
+      padding-inline: var(--space-md);
+    }
+  }
+{% endstyle %}
+
+{% schema %}
+{
+  "name": "t:sections.header.name",
+  "settings": [
+    { "type": "header", "content": "t:sections.header.content.header" },
+    { "type": "image_picker", "id": "header_logo", "label": "t:sections.header.content.logo_label" },
+    {
+      "type": "range",
+      "id": "header_logo_width",
+      "label": "t:sections.header.content.logo_width_label",
+      "min": 10,
+      "max": 60,
+      "step": 1,
+      "unit": "px",
+      "default": 48
+    },
+
+    { "type": "header", "content": "t:sections.header.settings.header" },
+    { "type": "checkbox", "id": "show_search", "label": "t:sections.header.settings.show_search", "default": true },
+    { "type": "checkbox", "id": "show_cart", "label": "t:sections.header.settings.show_cart", "default": true },
+    { "type": "checkbox", "id": "show_account", "label": "t:sections.header.settings.show_account", "default": true },
+    {
+      "type": "range",
+      "id": "header_icon_size",
+      "label": "t:sections.header.settings.header_icon_size",
+      "min": 10,
+      "max": 60,
+      "step": 1,
+      "unit": "px",
+      "default": 24
+    }
+  ],
+  "presets": [{ "name": "t:sections.header.name", "category": "Header" }]
+}
+{% endschema %}

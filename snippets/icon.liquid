@@ -1,0 +1,139 @@
+{%- comment -%}
+  Usage:
+  {% render 'icon', icon_name: 'search' %}
+  {% render 'icon', icon_name: 'cart', icon_size: 20, stroke_width: 1.5, icon_color: '#FFFCFB' %}
+
+  Parameters:
+  - icon_name:    search, cart, account, user, menu, close, arrow
+  - icon_size:    px value (default 24)
+  - stroke_width: line thickness (default 1.5)
+  - icon_color:   any CSS color (default currentColor)
+{%- endcomment -%}
+
+{%- assign size = icon_size | default: 24 -%}
+{%- assign stroke = stroke_width | default: 1.5 -%}
+{%- assign color = icon_color | default: 'currentColor' -%}
+
+{%- case icon_name -%}
+
+  {%- when 'search' -%}
+    <svg
+      xmlns="http://www.w3.org/2000/svg"
+      width="{{ size }}"
+      height="{{ size }}"
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="{{ color }}"
+      stroke-width="{{ stroke }}"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+      class="theme-icon theme-icon--search"
+      aria-hidden="true"
+      focusable="false"
+    >
+      <path d="m21 21-4.34-4.34"/>
+      <circle cx="11" cy="11" r="8"/>
+    </svg>
+
+  {%- when 'cart' -%}
+    <svg
+      xmlns="http://www.w3.org/2000/svg"
+      width="{{ size }}"
+      height="{{ size }}"
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="{{ color }}"
+      stroke-width="{{ stroke }}"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+      class="theme-icon theme-icon--cart"
+      aria-hidden="true"
+      focusable="false"
+    >
+      <path d="M16 5h6"/>
+      <path d="M19 2v6"/>
+      <path d="m2.05 2.05 1.099-.028a1 1 0 0 1 1.008.815l2.69 14.347A1 1 0 0 0 7.83 18H18"/>
+      <path d="M4.564 5H12"/>
+      <path d="M6.25 14h12.712a2 2 0 0 0 1.991-1.57l.172-1.041"/>
+      <circle cx="18" cy="20" r="2"/>
+      <circle cx="8" cy="20" r="2"/>
+    </svg>
+
+  {%- when 'user', 'account' -%}
+    <svg
+      xmlns="http://www.w3.org/2000/svg"
+      width="{{ size }}"
+      height="{{ size }}"
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="{{ color }}"
+      stroke-width="{{ stroke }}"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+      class="theme-icon theme-icon--user"
+      aria-hidden="true"
+      focusable="false"
+    >
+      <circle cx="12" cy="8" r="5"/>
+      <path d="M20 21a8 8 0 0 0-16 0"/>
+    </svg>
+
+  {%- when 'menu' -%}
+    <svg
+      xmlns="http://www.w3.org/2000/svg"
+      width="{{ size }}"
+      height="{{ size }}"
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="{{ color }}"
+      stroke-width="{{ stroke }}"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+      class="theme-icon theme-icon--menu"
+      aria-hidden="true"
+      focusable="false"
+    >
+      <path d="M4 5h16"/>
+      <path d="M4 12h16"/>
+      <path d="M4 19h16"/>
+    </svg>
+
+  {%- when 'close' -%}
+    <svg
+      xmlns="http://www.w3.org/2000/svg"
+      width="{{ size }}"
+      height="{{ size }}"
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="{{ color }}"
+      stroke-width="{{ stroke }}"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+      class="theme-icon theme-icon--close"
+      aria-hidden="true"
+      focusable="false"
+    >
+      <path d="M6 6l12 12"/>
+      <path d="M18 6L6 18"/>
+    </svg>
+
+  {%- when 'arrow' -%}
+    <svg
+      xmlns="http://www.w3.org/2000/svg"
+      width="{{ size }}"
+      height="{{ size }}"
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="{{ color }}"
+      stroke-width="{{ stroke }}"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+      class="theme-icon theme-icon--arrow"
+      aria-hidden="true"
+      focusable="false"
+    >
+      <path d="M5 12h14"/>
+      <path d="M13 6l6 6-6 6"/>
+    </svg>
+
+{%- endcase -%}

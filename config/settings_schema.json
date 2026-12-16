@@ -142,18 +142,6 @@
       { "type": "header", "content": "t:typography.headings.h3" },
       {
         "type": "range",
-<<<<<<< HEAD
-        "id": "input_corner_radius",
-        "min": 0,
-        "max": 10,
-        "step": 1,
-        "unit": "px",
-        "label": "t:labels.input_corner_radius",
-        "default": 4
-      }
-    ]
-  }
-=======
         "id": "h3_size",
         "min": 16,
         "max": 52,
@@ -417,5 +405,4 @@
     }
   ]
 }
->>>>>>> dc5b96d4539030f339519041392c3d2c8a130290
 ]
