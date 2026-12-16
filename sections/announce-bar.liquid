@@ -1,0 +1,92 @@
+{% if section.settings.show_bar %}
+  <div class="announce-bar">
+    <div class="container">
+      <span class="announce-bar__text">{{ section.settings.text }}</span>
+      {% if section.settings.link_text != blank %}
+        <a class="announce-bar__link" href="{{ section.settings.link_url }}">{{ section.settings.link_text }}</a>
+      {% endif %}
+    </div>
+  </div>
+{% endif %}
+
+{% style %}
+  .announce-bar {
+    background: {{ section.settings.background_color }};
+    padding: var(--space-sm) var(--page-margin);
+  }
+
+  .announce-bar .container {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-sm);
+  }
+
+  .announce-bar .announce-bar__text {
+    color: {{ section.settings.text_color }};
+    font-family: var(--font-body);
+    font-size: 12px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+
+  .announce-bar .announce-bar__link {
+    color: {{ section.settings.link_color }};
+    font-family: var(--font-body);
+    font-size: 12px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    text-decoration: underline;
+    text-underline-offset: 4px;
+    transition: opacity 150ms ease-out;
+  }
+
+  .announce-bar .announce-bar__link:hover {
+    opacity: 0.8;
+  }
+{% endstyle %}
+
+{% schema %}
+{
+  "name": "t:sections.announce_bar.name",
+  "settings": [
+    { "type": "header", "content": "t:sections.announce_bar.content.header" },
+    { "type": "checkbox", "id": "show_bar", "label": "t:sections.announce_bar.content.show_label", "default": true },
+    {
+      "type": "text",
+      "id": "text",
+      "label": "t:sections.announce_bar.content.text",
+      "default": "Free shipping on orders over $100"
+    },
+    {
+      "type": "text",
+      "id": "link_text",
+      "label": "t:sections.announce_bar.content.link_text",
+      "default": "Free shipping over $120"
+    },
+    { "type": "url", "id": "link_url", "label": "t:sections.announce_bar.content.link_url" },
+
+    { "type": "header", "content": "t:sections.announce_bar.styles.header" },
+    {
+      "type": "color",
+      "id": "background_color",
+      "label": "t:sections.announce_bar.styles.background_color",
+      "default": "#220E06"
+    },
+    {
+      "type": "color",
+      "id": "text_color",
+      "label": "t:sections.announce_bar.styles.text_color",
+      "default": "#FFFCFB"
+    },
+    {
+      "type": "color",
+      "id": "link_color",
+      "label": "t:sections.announce_bar.styles.link_color",
+      "default": "#FFFCFB"
+    }
+  ],
+  "presets": [{ "name": "t:sections.announce_bar.name" }]
+}
+{% endschema %}

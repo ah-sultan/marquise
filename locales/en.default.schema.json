@@ -1,70 +1,66 @@
 {
-  "general": {
-    "404": "Not found",
-    "article": "Article",
-    "block": "Block",
-    "blog": "Blog",
-    "cart": "Cart",
-    "collection": "Collection",
-    "collections": "Collections",
-    "collection_card": "Collection card",
-    "collections_grid": "Collections grid",
-    "colors": "Colors",
-    "column": "Column",
-    "container": "Container",
-    "content": "Content",
-    "fonts": "Fonts",
-    "footer": "Footer",
-    "group": "Group",
-    "header": "Header",
-    "hello_world": "Hello world",
-    "layout": "Layout",
-    "liquid_tips": "Liquid tips",
-    "main": "Main",
-    "page": "Page",
-    "password": "Password",
+  "colors": {
+    "name": "Colors",
     "primary": "Primary",
-    "product": "Product",
-    "row": "Row",
-    "search": "Search",
     "secondary": "Secondary",
-    "settings": "Settings",
-    "sidebar": "Sidebar",
-    "theme": "Theme",
-    "typography": "Typography"
-  },
-  "labels": {
-    "alignment": "Alignment",
     "background": "Background",
-    "foreground": "Foreground",
-    "grid_gap": "Grid spacing",
-    "grid_item_width": "Grid item width",
-    "input_corner_radius": "Input corner radius",
-    "layout_direction": "Layout direction",
-    "menu": "Menu",
-    "customer_account_menu": "Customer account menu",
-    "padding": "Padding",
-    "page_margin": "Page margin",
-    "page_width": "Page width",
-    "show_payment_icons": "Show payment icons"
+    "text": "Text",
+    "border": "Border"
   },
-  "options": {
-    "alignment": {
-      "left": "Left",
-      "center": "Center",
-      "right": "Right"
+  "typography": {
+    "name": "Typography",
+    "heading_font": "Heading Font",
+    "body_font": "Body Font",
+    "font": "Font Family",
+    "size": "Font Size",
+    "weight": "Font Weight",
+    "spacing": "Letter Spacing",
+    "line_height": "Line Height",
+    "case": {
+      "name": "Text transform",
+      "none": "Default",
+      "uppercase": "Uppercase",
+      "lowercase": "Lowercase",
+      "capitalize": "Capitalize"
     },
-    "direction": {
-      "horizontal": "Horizontal",
-      "vertical": "Vertical"
+
+    "headings": {
+      "name": "Headings",
+      "h1": "Heading 1",
+      "h2": "Heading 2",
+      "h3": "Heading 3",
+      "h4": "Heading 4",
+      "h5": "Heading 5",
+      "h6": "Heading 6"
     },
-    "page_width": {
-      "narrow": "Narrow",
-      "wide": "Wide"
-    },
-    "size": {
-      "large": "Large",
-      "small": "Small"
+
+    "body": {
+      "name": "Body text"
+    }
+  },
+  "layout": {
+    "name": "Layout",
+    "width": "Width",
+    "padding": "Padding",
+    "section_padding": "Section Padding",
+    "section_margin": "Section Margin"
+  },
+  "sections": {
+    "announce_bar": {
+      "name": "Announce Bar",
+      "content": {
+        "header": "Contents",
+        "show_label": "Show announce bar",
+        "text": "Add texts to your announce bar",
+        "link_text": "Link text",
+        "link_url": "Link URL"
+      },
+      "styles": {
+        "header": "Styles",
+        "link_color": "Link color",
+        "background_color": "Background color",
+        "text_color": "Text color"
+      }
     }
   }
 }

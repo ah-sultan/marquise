@@ -1,0 +1,2 @@
+shptka_7fd1d56b80be5965a19a4301e439a9fc
+shopify theme dev --store=marquise-aa3h2gxv.myshopify.com --password=shptka_7fd1d56b80be5965a19a4301e439a9fc --store-password=1

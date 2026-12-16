@@ -1,75 +1,148 @@
 [
   {
-    "name": "theme_info",
-    "theme_name": "Skeleton",
-    "theme_version": "0.1.0",
-    "theme_author": "Shopify",
-    "theme_documentation_url": "https://help.shopify.com/manual/online-store/themes",
-    "theme_support_url": "https://support.shopify.com/"
-  },
-  {
-    "name": "t:general.typography",
+    "name": "t:colors.name",
     "settings": [
       {
-        "type": "header",
-        "content": "t:general.fonts"
+        "type": "color",
+        "id": "color_primary",
+        "label": "t:colors.primary",
+        "default": "#220E06"
+      },
+      {
+        "type": "color",
+        "id": "color_secondary",
+        "label": "t:colors.secondary",
+        "default": "#6B5B55"
+      },
+      {
+        "type": "color",
+        "id": "color_background",
+        "label": "t:colors.background",
+        "default": "#FFFCFB"
+      },
+      {
+        "type": "color",
+        "id": "color_text",
+        "label": "t:colors.text",
+        "default": "#1E1B1A"
+      },
+      {
+        "type": "color",
+        "id": "color_border",
+        "label": "t:colors.border",
+        "default": "#D4C3BD"
+      }
+    ]
+  },
+  {
+    "name": "t:typography.name",
+    "settings": [
+      {
+        "type": "font_picker",
+        "id": "heading_font",
+        "label": "t:typography.heading_font",
+        "default": "helvetica_n7"
       },
       {
         "type": "font_picker",
-        "id": "type_primary_font",
-        "default": "work_sans_n4",
-        "label": "t:general.primary"
-      }
-    ]
-  },
-  {
-    "name": "t:general.layout",
-    "settings": [
-      {
-        "type": "select",
-        "id": "max_page_width",
-        "label": "t:labels.page_width",
-        "options": [
-          {
-            "value": "90rem",
-            "label": "t:options.page_width.narrow"
-          },
-          {
-            "value": "110rem",
-            "label": "t:options.page_width.wide"
-          }
-        ],
-        "default": "90rem"
+        "id": "body_font",
+        "label": "t:typography.body_font",
+        "default": "inter_n4"
       },
+
+      { "type": "header", "content": "t:typography.headings.name" },
+      { "type": "header", "content": "t:typography.headings.h1" },
       {
         "type": "range",
-        "id": "min_page_margin",
-        "min": 10,
-        "max": 100,
+        "id": "h1_size",
+        "min": 20,
+        "max": 80,
         "step": 1,
         "unit": "px",
-        "label": "t:labels.page_margin",
-        "default": 20
-      }
-    ]
-  },
-  {
-    "name": "t:general.colors",
-    "settings": [
-      {
-        "type": "color",
-        "id": "background_color",
-        "default": "#FFFFFF",
-        "label": "t:labels.background"
-      },
-      {
-        "type": "color",
-        "id": "foreground_color",
-        "default": "#333333",
-        "label": "t:labels.foreground"
+        "label": "t:typography.size",
+        "default": 56
       },
       {
         "type": "range",
+        "id": "h1_line_height",
+        "min": 100,
+        "max": 200,
+        "step": 5,
+        "unit": "%",
+        "label": "t:typography.line_height",
+        "default": 110
+      },
+      {
+        "type": "range",
+        "id": "h1_letter_spacing",
+        "min": -10,
+        "max": 20,
+        "step": 1,
+        "unit": "%",
+        "label": "t:typography.spacing",
+        "default": -1
+      },
+      {
+        "type": "select",
+        "id": "h1_case",
+        "label": "t:typography.case.name",
+        "options": [
+          { "value": "none", "label": "t:typography.case.none" },
+          { "value": "uppercase", "label": "t:typography.case.uppercase" },
+          { "value": "lowercase", "label": "t:typography.case.lowercase" },
+          { "value": "capitalize", "label": "t:typography.case.capitalize" }
+        ],
+        "default": "none"
+      },
+
+      { "type": "header", "content": "t:typography.headings.h2" },
+      {
+        "type": "range",
+        "id": "h2_size",
+        "min": 20,
+        "max": 64,
+        "step": 1,
+        "unit": "px",
+        "label": "t:typography.size",
+        "default": 44
+      },
+      {
+        "type": "range",
+        "id": "h2_line_height",
+        "min": 100,
+        "max": 200,
+        "step": 5,
+        "unit": "%",
+        "label": "t:typography.line_height",
+        "default": 115
+      },
+      {
+        "type": "range",
+        "id": "h2_letter_spacing",
+        "min": -10,
+        "max": 20,
+        "step": 1,
+        "unit": "%",
+        "label": "t:typography.spacing",
+        "default": 0
+      },
+      {
+        "type": "select",
+        "id": "h2_case",
+        "label": "t:typography.case.name",
+        "options": [
+          { "value": "none", "label": "t:typography.case.none" },
+          { "value": "uppercase", "label": "t:typography.case.uppercase" },
+          { "value": "lowercase", "label": "t:typography.case.lowercase" },
+          { "value": "capitalize", "label": "t:typography.case.capitalize" }
+        ],
+        "default": "none"
+      },
+
+      { "type": "header", "content": "t:typography.headings.h3" },
+      {
+        "type": "range",
+<<<<<<< HEAD
         "id": "input_corner_radius",
         "min": 0,
         "max": 10,
@@ -80,4 +153,269 @@
       }
     ]
   }
+=======
+        "id": "h3_size",
+        "min": 16,
+        "max": 52,
+        "step": 1,
+        "unit": "px",
+        "label": "t:typography.size",
+        "default": 36
+      },
+      {
+        "type": "range",
+        "id": "h3_line_height",
+        "min": 100,
+        "max": 200,
+        "step": 5,
+        "unit": "%",
+        "label": "t:typography.line_height",
+        "default": 115
+      },
+      {
+        "type": "range",
+        "id": "h3_letter_spacing",
+        "min": -10,
+        "max": 20,
+        "step": 1,
+        "unit": "%",
+        "label": "t:typography.spacing",
+        "default": 0
+      },
+      {
+        "type": "select",
+        "id": "h3_case",
+        "label": "t:typography.case.name",
+        "options": [
+          { "value": "none", "label": "t:typography.case.none" },
+          { "value": "uppercase", "label": "t:typography.case.uppercase" },
+          { "value": "lowercase", "label": "t:typography.case.lowercase" },
+          { "value": "capitalize", "label": "t:typography.case.capitalize" }
+        ],
+        "default": "none"
+      },
+
+      { "type": "header", "content": "t:typography.headings.h4" },
+      {
+        "type": "range",
+        "id": "h4_size",
+        "min": 14,
+        "max": 40,
+        "step": 1,
+        "unit": "px",
+        "label": "t:typography.size",
+        "default": 28
+      },
+      {
+        "type": "range",
+        "id": "h4_line_height",
+        "min": 100,
+        "max": 200,
+        "step": 5,
+        "unit": "%",
+        "label": "t:typography.line_height",
+        "default": 120
+      },
+      {
+        "type": "range",
+        "id": "h4_letter_spacing",
+        "min": -10,
+        "max": 20,
+        "step": 1,
+        "unit": "%",
+        "label": "t:typography.spacing",
+        "default": 0
+      },
+      {
+        "type": "select",
+        "id": "h4_case",
+        "label": "t:typography.case.name",
+        "options": [
+          { "value": "none", "label": "t:typography.case.none" },
+          { "value": "uppercase", "label": "t:typography.case.uppercase" },
+          { "value": "lowercase", "label": "t:typography.case.lowercase" },
+          { "value": "capitalize", "label": "t:typography.case.capitalize" }
+        ],
+        "default": "none"
+      },
+
+      { "type": "header", "content": "t:typography.headings.h5" },
+      {
+        "type": "range",
+        "id": "h5_size",
+        "min": 12,
+        "max": 28,
+        "step": 1,
+        "unit": "px",
+        "label": "t:typography.size",
+        "default": 20
+      },
+      {
+        "type": "range",
+        "id": "h5_line_height",
+        "min": 100,
+        "max": 200,
+        "step": 5,
+        "unit": "%",
+        "label": "t:typography.line_height",
+        "default": 140
+      },
+      {
+        "type": "range",
+        "id": "h5_letter_spacing",
+        "min": -10,
+        "max": 20,
+        "step": 1,
+        "unit": "%",
+        "label": "t:typography.spacing",
+        "default": 0
+      },
+      {
+        "type": "select",
+        "id": "h5_case",
+        "label": "t:typography.case.name",
+        "options": [
+          { "value": "none", "label": "t:typography.case.none" },
+          { "value": "uppercase", "label": "t:typography.case.uppercase" },
+          { "value": "lowercase", "label": "t:typography.case.lowercase" },
+          { "value": "capitalize", "label": "t:typography.case.capitalize" }
+        ],
+        "default": "none"
+      },
+
+      { "type": "header", "content": "t:typography.headings.h6" },
+      {
+        "type": "range",
+        "id": "h6_size",
+        "min": 12,
+        "max": 24,
+        "step": 1,
+        "unit": "px",
+        "label": "t:typography.size",
+        "default": 16
+      },
+      {
+        "type": "range",
+        "id": "h6_line_height",
+        "min": 100,
+        "max": 200,
+        "step": 5,
+        "unit": "%",
+        "label": "t:typography.line_height",
+        "default": 150
+      },
+      {
+        "type": "range",
+        "id": "h6_letter_spacing",
+        "min": -10,
+        "max": 20,
+        "step": 1,
+        "unit": "%",
+        "label": "t:typography.spacing",
+        "default": 0
+      },
+      {
+        "type": "select",
+        "id": "h6_case",
+        "label": "t:typography.case.name",
+        "options": [
+          { "value": "none", "label": "t:typography.case.none" },
+          { "value": "uppercase", "label": "t:typography.case.uppercase" },
+          { "value": "lowercase", "label": "t:typography.case.lowercase" },
+          { "value": "capitalize", "label": "t:typography.case.capitalize" }
+        ],
+        "default": "none"
+      },
+
+      { "type": "header", "content": "t:typography.body.name" },
+      {
+        "type": "range",
+        "id": "body_size",
+        "min": 12,
+        "max": 24,
+        "step": 1,
+        "unit": "px",
+        "label": "t:typography.size",
+        "default": 16
+      },
+      {
+        "type": "range",
+        "id": "body_line_height",
+        "min": 100,
+        "max": 200,
+        "step": 5,
+        "unit": "%",
+        "label": "t:typography.line_height",
+        "default": 150
+      },
+      {
+        "type": "range",
+        "id": "body_letter_spacing",
+        "min": -10,
+        "max": 20,
+        "step": 1,
+        "unit": "%",
+        "label": "t:typography.spacing",
+        "default": 0
+      },
+      {
+        "type": "select",
+        "id": "body_case",
+        "label": "t:typography.case.name",
+        "options": [
+          { "value": "none", "label": "t:typography.case.none" },
+          { "value": "uppercase", "label": "t:typography.case.uppercase" },
+          { "value": "lowercase", "label": "t:typography.case.lowercase" },
+          { "value": "capitalize", "label": "t:typography.case.capitalize" }
+        ],
+        "default": "none"
+      }
+    ]
+  },
+  {
+  "name": "t:layout.name",
+  "settings": [
+    {
+      "type": "range",
+      "id": "page_width",
+      "min": 960,
+      "max": 1600,
+      "step": 10,
+      "unit": "px",
+      "label": "t:layout.width",
+      "default": 1280
+    },
+    {
+      "type": "range",
+      "id": "page_padding",
+      "min": 0,
+      "max": 64,
+      "step": 2,
+      "unit": "px",
+      "label": "t:layout.padding",
+      "default": 24
+    },
+    {
+      "type": "range",
+      "id": "section_padding",
+      "min": 0,
+      "max": 160,
+      "step": 8,
+      "unit": "px",
+      "label": "t:layout.section_padding",
+      "default": 64
+    },
+    {
+      "type": "range",
+      "id": "section_margin",
+      "min": 0,
+      "max": 160,
+      "step": 8,
+      "unit": "px",
+      "label": "t:layout.section_margin",
+      "default": 0
+    }
+  ]
+}
+>>>>>>> dc5b96d4539030f339519041392c3d2c8a130290
 ]
